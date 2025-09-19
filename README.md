@@ -1,4 +1,4 @@
-# Using Data to Drive Decisions related to New York Real Estate 
+# Using Data to Drive Decisions related to Real Estate 
 ## Repo directory structure
 
     ├── README.md 
